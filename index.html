@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Lovely, with love</title>
+<meta name="claude:search" content="An interactive birthday surprise website in Hinglish, styled as a blush and cream scrapbook, with a love letter, memory book, animated cake and fireworks.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<button id="musicBtn" aria-label="Music on or off">♫ Music</button>
+<main>
+
+<section class="screen active">
+  <p class="hand">A little surprise for you...</p>
+  <div class="heart">❤️</div>
+  <h1>Hey, Lovely!</h1>
+  <p>Someone has something special to tell you.</p>
+  <button class="btn" id="openBtn">Open Your Surprise</button>
+</section>
+
+<section class="screen">
+  <h1 class="glow">Happiest 20th Birthday, Lovely!</h1>
+  <div class="cake"><i></i><i></i><i></i></div>
+  <p>Finally, you're stepping into your twenties. I hope this new chapter brings you happiness, confidence, independence, unforgettable memories and countless reasons to smile.</p>
+  <p class="hand">Aaj ka din sirf tumhara hai, Honey. Dil khol ke hasna, cake pehle khud khana, aur kisi ko mat batana ki kitna khaya.</p>
+</section>
+
+<section class="screen">
+  <h2>Paanch saal, hum dono</h2>
+  <ol class="timeline">
+    <li><b>Shuruaat</b>Ek simple si dosti. Tab kise pata tha ki yeh itni khaas ban jayegi.</li>
+    <li><b>Baatein</b>Kabhi kaam ki, zyadatar bekaar ki. Aur sach kahun, bekaar wali hi best thi.</li>
+    <li><b>Silly moments</b>Woh hansi jiska reason ab yaad bhi nahi, par feeling yaad hai.</li>
+    <li><b>Yaadein</b>Chhoti-chhoti cheezein, jo dheere se dil mein jagah bana gayi.</li>
+    <li><b>Badlav</b>Hum badle, haalaat badle, priorities badli. Phir bhi tum meri kahani ka hissa rahi.</li>
+    <li><b>Kuch aur</b>Dosti ke beech kahin, mere liye feelings thodi zyada gehri ho gayi.</li>
+  </ol>
+</section>
+
+<section class="screen">
+  <h2>Things I love about you</h2>
+  <p>Card pe tap karo.</p>
+  <div class="cards">
+    <button data-msg="Jab tum dil se smile karti ho, toh mera kharab din bhi haar maan leta hai.">Your Smile</button>
+    <button data-msg="Tum jaisi ho, waisi hi yaad rehti ho. Copy nahi ho sakti.">Your Personality</button>
+    <button data-msg="Jo cheezein tum bina soche karti ho, wahi sabse pyaari lagti hain.">Your Little Habits</button>
+    <button data-msg="Normal si baat bhi tum bolo toh sunne ka mann karta hai.">Your Way of Talking</button>
+    <button data-msg="Tumhare sapne chhote mat karna. Main door se bhi taali bajaunga.">Your Dreams</button>
+    <button data-msg="Koi ek reason nahi hai. Bas tum, poori ki poori.">Simply You</button>
+  </div>
+</section>
+
+<section class="screen">
+  <h2>A letter from my heart</h2>
+  <article class="paper">
+    <p class="hand">Meri Honey,</p>
+    <p>Lovely, kabhi-kabhi mujhe apni feelings express karna easy nahi lagta. I overthink, I struggle with words, but I still try to be honest. Because you have been someone who means a lot to me.</p>
+    <p>Kabhi words nahi milte, kabhi darr lagta hai ki tum kya sochogi. Par jo bhi feel karta hoon, chahta hoon ki woh genuine ho.</p>
+    <p>Paanch saal pehle mujhe ek dost mili thi. Aaj bhi tum meri best friend ho, aur haan, woh ladki bhi jisse main dil se pyaar kar baitha. Dono baatein sach hain.</p>
+    <p>Isse tumse kuch maangna nahi hai. Koi jawab, koi promise, kuch nahi. Bas yeh batana tha ki tum kisi ke liye bahut matter karti ho.</p>
+    <p>Main chahta hoon tum khush raho, successful bano, apne pairon pe khadi ho, aur kabhi khud ko chhota mat samjho.</p>
+    <p>I don't know what the future holds, but I genuinely hope it treats you beautifully.</p>
+  </article>
+</section>
+
+<section class="screen">
+  <h2>Our little memory book</h2>
+  <div id="album"></div>
+</section>
+
+<section class="screen">
+  <h2>Thoda sa romance</h2>
+  <blockquote>You're not just someone I want beautiful days with; you're someone I wish beautiful days for.</blockquote>
+  <blockquote>I don't want a perfect version of you. I want you to feel comfortable being yourself.</blockquote>
+  <blockquote>Among all the ordinary moments of life, some people become memories you never want to forget.</blockquote>
+  <blockquote>I hope you always find reasons to smile, even on the days when I'm not around.</blockquote>
+  <h2>Before this year ends</h2>
+  <article class="paper">
+    <p>Aaj saal ka aakhri din hai, aur tumhara pehla din bees ka. Before this year ends, I just want to thank you for being a part of it.</p>
+    <p>Un conversations ke liye, random laughter ke liye, chhote moments ke liye, aur meri life mein rehne ke liye. Sab kuch express karna mere liye easy nahi hota, but I'm genuinely grateful for you.</p>
+  </article>
+</section>
+
+<section class="screen">
+  <h2>Welcome to your twenties</h2>
+  <p>Bin maangi advice, but pyaar se.</p>
+  <ul class="advice">
+    <li>💼 Apna paisa khud kamao. Financial independence is freedom.</li>
+    <li>💰 Money aur investing samjho, chhote se shuru karo.</li>
+    <li>📚 Naye skills seekhna kabhi band mat karna.</li>
+    <li>🌍 Duniya explore karo.</li>
+    <li>✈️ Travel karo, alag cultures ko jiyo.</li>
+    <li>🕊️ Apni mental peace protect karo.</li>
+    <li>👑 Self-respect pe compromise nahi.</li>
+    <li>🌱 Apni journey ko compare mat karo.</li>
+    <li>🔁 Promises se zyada consistency chuno.</li>
+    <li>🌸 Aisi life banao jo tumhe sach mein khush kare.</li>
+  </ul>
+</section>
+
+<section class="screen">
+  <h2>To 25-year-old Lovely</h2>
+  <article class="paper">
+    <p class="hand">Dear 25-year-old Lovely,</p>
+    <p>I wonder where you are right now, what you've achieved, which places you've visited and which dreams you've fulfilled.</p>
+    <p>Kya ab bhi usi tarah hasti ho? Kya woh sapna poora hua jiske baare mein bolne se pehle tum thoda hichkichati thi?</p>
+    <p>I hope you're proud of the girl who started her twenties with so many possibilities.</p>
+    <p>I hope you're happier, stronger, wiser and living a life that feels like your own.</p>
+    <p class="hand">From the year you turned twenty 🤍</p>
+  </article>
+</section>
+
+<section class="screen">
+  <h2>One last surprise</h2>
+  <div class="cake" id="lastCake"><i></i><i></i><i></i></div>
+  <p>Aankhein band karo, wish socho, phir button dabao.</p>
+  <button class="btn" id="wishBtn">Make a Birthday Wish ✨</button>
+  <div id="final" hidden>
+    <article class="paper">
+      <p>Lovely, I hope your twenties become one of the most beautiful chapters of your life.</p>
+      <p>May you find happiness, success, freedom, genuine friendships, beautiful experiences and everything your heart wishes for.</p>
+      <p>Thank you for being a part of my life.</p>
+      <p class="hand">Happy 20th Birthday, my Lovely! ❤️</p>
+    </article>
+    <p>With love, gratitude and countless wishes.<br>Your best friend, your admirer, and someone who will always wish the best for you.</p>
+    <button class="btn" id="replayBtn">Replay the surprise</button>
+  </div>
+</section>
+</main>
+
+<nav hidden><button id="backBtn">Back</button><span id="count"></span><button id="nextBtn">Next</button></nav>
+<div id="toast" role="status"></div>
+<audio id="music" src="music.mp3" loop preload="none"></audio>
+<script src="script.js"></script>
+</body>
+</html>
